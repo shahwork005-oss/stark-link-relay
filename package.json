@@ -1,0 +1,15 @@
+{
+  "name": "stark-link-relay",
+  "version": "1.0.0",
+  "description": "Stark-Link Relay Server for cross-device communication",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}
